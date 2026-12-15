@@ -1,0 +1,72 @@
+{
+  "manifest_sha256": "955a03367190dcb068e59ad93369ae1d5ec276f3997b04c9682797193253cdf6",
+  "checkpoint_sha256": "21b8711787c4a75861b02cff6aa81675a3a943d32b435a68262ac4461e476ba4",
+  "variant": "bf16",
+  "mode": "check",
+  "cases": [
+    {
+      "name": "gradient-t10-normal-noise",
+      "eager_vs_cpu": {
+        "cosine": 0.9999550648311926,
+        "relative_l2": 0.01023696601145185,
+        "max_abs": 0.014903485774993896
+      },
+      "graph_vs_cpu": {
+        "cosine": 0.9999550648311926,
+        "relative_l2": 0.01023696601145185,
+        "max_abs": 0.014903485774993896
+      },
+      "repeat_vs_cpu": {
+        "cosine": 0.9999550648311926,
+        "relative_l2": 0.01023696601145185,
+        "max_abs": 0.014903485774993896
+      },
+      "eager_vs_graph": {
+        "cosine": 1.0,
+        "relative_l2": 0.0,
+        "max_abs": 0.0
+      },
+      "repeat_bitwise_equal": true,
+      "accepted": true
+    },
+    {
+      "name": "gradient-t21-normal-noise",
+      "eager_vs_cpu": {
+        "cosine": 0.9998457633030396,
+        "relative_l2": 0.01764236973199564,
+        "max_abs": 0.029182031750679016
+      },
+      "graph_vs_cpu": {
+        "cosine": 0.9998457633030396,
+        "relative_l2": 0.01764236973199564,
+        "max_abs": 0.029182031750679016
+      },
+      "repeat_vs_cpu": {
+        "cosine": 0.9998457633030396,
+        "relative_l2": 0.01764236973199564,
+        "max_abs": 0.029182031750679016
+      },
+      "eager_vs_graph": {
+        "cosine": 1.0,
+        "relative_l2": 0.0,
+        "max_abs": 0.0
+      },
+      "repeat_bitwise_equal": true,
+      "accepted": true
+    }
+  ],
+  "input_sha256": "7886aaa0e5aaa70e08b58cb82c57b1e19c2eecb32496a8017d26a17534044a1d",
+  "limits": {
+    "min_cosine": 0.9998,
+    "max_relative_l2": 0.02,
+    "max_abs": 0.03125,
+    "eager_graph_max_abs": 0.0
+  },
+  "tuning": {
+    "directory": null,
+    "autotune": false
+  },
+  "cpu_reference_sha256": "62234ed2553c2cd02a41db41e5c06a7e177a0a19b1bf391c8ba43c92e6824097",
+  "device": "maca:0",
+  "passed": true
+}
